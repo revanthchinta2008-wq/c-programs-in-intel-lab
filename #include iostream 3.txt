@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main() 
+{
+    int a;
+    int b;
+    cout<<"Enter your Reg No:revanth";
+    cin >>a;
+    cout<<"enter you friends reg no";
+    cin>>b;
+    cout<<"revanth reg no is:"<<a<<endl;
+    cout<<"your friends reg no is:"<<b;
+    return 0;
+}

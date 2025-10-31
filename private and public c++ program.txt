@@ -1,0 +1,47 @@
+#include <iostream>
+using namespace std;
+
+class Teacher 
+{
+    private :
+    //Data member
+    string name;
+    string subject;
+    int year;
+public :
+void setdetailing(string tname, string tsubject, int tyear)
+{
+    name = tname;
+    subject= tsubject;
+    year= tyear;
+}
+//member function
+void display()
+{
+    cout << "name :"<<name 
+         << ",subject :"<<subject
+         << ",year :"<<year << endl;
+}
+    
+};
+
+int main()
+{
+    //creating 2 object
+    Teacher t1, t2, t3;
+    //Assign values to object
+    /*t1.name= "Riya";
+    t1.subject = "electronics";
+    t1.year = "9"; */
+    
+    t1.setdetailing("Riya","electronics",9) ;
+    t2.setdetailing("revanth","cse",14) ;
+    t3.setdetailing("sumanth","physics",6) ;
+    
+    t1.display();
+    t2.display();
+    t3.display();
+    
+   
+   return 0;
+}

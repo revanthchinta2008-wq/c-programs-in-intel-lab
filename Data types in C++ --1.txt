@@ -1,0 +1,27 @@
+//Data types in C++
+#include <iostream>
+using namespace std;
+int main() 
+{
+    //Integer data types is used to store whole numbers
+    int a=12;
+    
+    //float data types is used to store decimal values
+    float b=24.5;
+    
+    //double is used to store double precision decimal values
+    double c=13.345;
+    
+    //char is used to store a single character
+    char d= 'r';
+    
+    //string is used to store a sequence of characters
+    string e="Revanth";
+    
+    cout <<"Integer"<<a<<endl;
+    cout <<"float"<<b<<endl;
+    cout <<"double"<<c<<endl;
+    cout <<"char"<<d<<endl;
+    cout <<"string"<<e<<endl;
+    return 0;
+}

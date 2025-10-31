@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+int main() 
+{
+    int a;
+    cout<<"Enter your Reg No:";
+    cin >>a;
+    cout<<"your reg no is:"<<a;
+    return 0;
+}

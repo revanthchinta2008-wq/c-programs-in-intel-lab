@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+int main() 
+{
+    int a=10,b=20;
+    cout << "BITWISE AND : "<< (a > 0 & b < 0)<<endl;
+    cout << "BITWISE OR : "<< (a > 0 | b< 2)<<endl;
+    cout << "Logical NOT :"<< (a < 0)<<endl;
+
+    return 0;
+}

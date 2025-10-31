@@ -1,0 +1,399 @@
+#include <iostream>
+using namespace std;
+
+class Car
+{
+   public :
+    //Data member
+    string make;
+    string model;
+    int year;
+ 
+    //Default constructor(no parameters)
+    Car()
+    {
+        make = "Benz";
+        model  = "Xo8";
+        year = 2;
+    }
+
+
+//member function
+void displayinfo()
+{
+    cout << "year :"<<year <<endl
+         << "make :"<<make <<endl
+         << "model :"<<model << endl;
+}
+ 
+};
+
+int main()
+{
+    //creating an object usinf default constructor
+    Car myCar;
+ 
+    myCar.displayinfo();
+ 
+ 
+   return 0;
+}
+
+
+___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+
+
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+   public :
+    //Data member
+    string name;
+    string dept;
+    int experience;
+    double salary;
+ 
+ 
+//constructor
+Teacher()
+{
+ cout << "I am a default constructor"<<endl;
+}
+void displayinfo()
+{
+    cout << "name:"<<name <<endl;
+    cout << "department :"<<dept <<endl;
+    cout << "experience :"<<experience << endl;
+    cout << "salary :"<<salary << endl;
+}
+ 
+};
+int main()
+{
+    //creating an object
+    Teacher T1;
+ 
+ 
+   return 0;
+}
+
+
+
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+#include <iostream>
+using namespace std;
+
+class Teacher 
+{
+    private :
+    //Data member
+    string name;
+    string subject;
+    int year;
+public :
+void setdetailing(string tname, string tsubject, int tyear)
+{
+    name = tname;
+    subject= tsubject;
+    year= tyear;
+}
+//member function
+void display()
+{
+    cout << "name :"<<name 
+         << ",subject :"<<subject
+         << ",year :"<<year << endl;
+}
+    
+};
+
+int main()
+{
+    //creating 2 object
+    Teacher t1, t2, t3;
+    //Assign values to object
+    /*t1.name= "Riya";
+    t1.subject = "electronics";
+    t1.year = "9"; */
+    
+    t1.setdetailing("Riya","electronics",9) ;
+    t2.setdetailing("revanth","cse",14) ;
+    t3.setdetailing("sumanth","physics",6) ;
+    
+    t1.display();
+    t2.display();
+    t3.display();
+    
+   
+   return 0;
+}
+
+
+
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+
+
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+   public :
+    //Data member
+    string name;
+    string dept;
+    int experience;
+    double salary;
+    
+    
+//constructor
+Teacher()
+{
+  name = "revanth";
+  dept = "cse";
+  experience = 10;
+  salary = 35000;
+}
+void displayinfo()
+{
+    cout << "name:"<<name <<endl;
+    cout << "department :"<<dept <<endl;
+    cout << "experience :"<<experience << endl;
+    cout << "salary :"<<salary << endl;
+}
+    
+};
+int main()
+{
+    //creating an object 
+    Teacher T1;
+    
+    
+    T1.displayinfo();
+    
+   return 0;
+}
+
+
+
+
+___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+   public :
+    //Data member
+    string name;
+    string dept;
+    int experience;
+    double salary;
+    
+    
+//constructor
+Teacher()
+{
+  
+  
+  cout << "name:"<<"revanth" <<endl;
+    cout << "department :" <<"cse" <<endl;
+    cout << "experience :" << 10<<endl ;
+    cout << "salary :" << 35000<<endl ;
+}
+
+
+    
+};
+int main()
+{
+    //creating an object 
+    Teacher T1;
+    
+    
+   return 0;
+}
+
+
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+
+
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+   public :
+    //Data member
+    string name;
+    string dept;
+    int experience;
+    int salary;
+    
+    
+//constructor
+Teacher(string n,string d,int e,int s)
+{
+    name = n;
+    dept = d;
+    experience = e;
+    salary = s;
+
+
+  
+  
+  cout << "name:" <<n <<endl;
+    cout << "department :" <<d <<endl;
+    cout << "experience :"<< e<<endl ;
+    cout << "salary :" << s<<endl ;
+}
+
+    
+};
+int main()
+{
+    //creating an object 
+    Teacher T1("Arib","cse",10,34000);
+    
+    
+   return 0;
+}
+
+
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+#include <iostream>
+using namespace std;
+
+class Teacher
+{
+   public :
+    //Data member
+    string name;
+    string dept;
+    int experience;
+    int salary;
+    
+    
+//constructor
+
+Teacher(string n,string d,int e,int s)
+{
+   
+  cout << "name:" <<n <<endl;
+    cout << "department :" <<d <<endl;
+    cout << "experience :"<< e<<endl ;
+    cout << "salary :" << s<<endl ;
+}
+
+
+    
+};
+int main()
+{
+    //creating an object 
+    Teacher T1("Arib","cse",10,34000);
+    cout<<endl;
+    Teacher T2("revanth","ece",12,36000);
+    
+   return 0;
+}
+
+
+__________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+#include <iostream>
+using namespace std;
+
+class Movie
+{
+   public :
+    //Data member
+    string title;
+    string director;
+    double duration;
+    int collection;
+    
+    Movie()
+{
+     cout << "Enter movie title :"<<endl;
+     getline(cin, title);
+     cout<<endl;
+     cout << "Enter director name :"<<endl;
+     getline(cin, director);
+     cout<<endl;
+     cout << "Enter duration(in minutes) :"<<endl;
+     cin >> duration;
+     cout <<endl;
+     cout << "Enter the box office collection :"<<endl;;
+     cin >> collection;
+     cout <<endl;
+}
+     
+ 
+   void displayinfo()
+   {
+      cout << "title :"<<title<<endl;
+      cout << "director :"<<director<<endl;
+      cout << "duration :"<<duration<<endl;
+      cout << "collection :"<<collection<<endl;
+      
+       
+   }
+
+   
+};
+int main()
+{
+    //creating an object 
+    Movie M1;
+    M1.displayinfo();
+    
+   
+    
+   return 0;
+}
+
+
+
+______________________________________________________________________________________________________________________
+
+
+#include <iostream>
+using namespace std;
+
+class Parent
+{
+  public :
+      void food()
+{
+     cout << "Inherited.burger, :"; }
+};
+class child : public parent // creating the child class and inheriting it    
+{ };
+ 
+int main()
+{
+   //creating an object 
+    child b;
+    b.food();
+    return 0;
+}
+

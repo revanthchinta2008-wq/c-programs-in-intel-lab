@@ -1,0 +1,40 @@
+#include <iostream>
+using namespace std;
+
+class Car 
+{
+   public :
+    //Data member
+    string make;
+    string model;
+    int year;
+    
+    //Default constructor(no parameters)
+    Car() 
+    {
+        make = "Benz";
+        model  = "Xo8";
+        year = 2;
+    }
+
+
+//member function
+void displayinfo()
+{
+    cout << "year :"<<year <<endl
+         << "make :"<<make <<endl
+         << "model :"<<model << endl;
+}
+    
+};
+
+int main()
+{
+    //creating an object usinf default constructor
+    Car myCar;
+    
+    myCar.displayinfo();
+   
+    
+   return 0;
+}

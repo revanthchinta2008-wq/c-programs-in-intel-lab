@@ -1,0 +1,70 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+
+//class defination
+
+    class Car {
+    public:
+    string brand; //data member
+    string model;
+    int price;
+    int year;
+    
+     //member function 
+     void display() {
+         cout << "brand :" << brand <<endl; 
+         cout<< "model :" << model <<endl;
+         cout<< "price :" << price <<endl; 
+         cout<< "year :" << year <<endl;
+         
+    }
+    
+};
+
+int main() {
+    //creating an object of the class
+    Car car1;
+    
+    cout << "enter ur brand :"<< endl;
+    //cin >>car1.brand;
+    getline(cin,car1.brand);
+    
+    cout << "enter ur model:"<< endl;
+   // cin >>car1.model;
+   getline(cin,car1.model);
+    
+    cout << "enter ur price :"<< endl;
+    cin >>car1.price;
+    
+    cout << "enter ur year :"<< endl;
+    cin >>car1.year;
+    
+    //member function
+     car1.display();
+   
+    cin.ignore(); //buffer values will be ignored
+   
+  
+   
+   Car car2; //creating an object to the class car
+     
+ cout << "enter ur brand :"<< endl;
+    //cin >>car1.brand;
+    getline(cin,car2.brand);
+    
+    cout << "enter ur model:"<< endl;
+   // cin >>car1.model;
+   getline(cin,car2.model);
+    
+    cout << "enter ur price :"<< endl;
+    cin >>car2.price;
+    
+    cout << "enter ur year :"<< endl;
+    cin >>car2.year;
+    
+    car2.display();
+   
+   
+   return 0;
+}

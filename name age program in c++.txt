@@ -1,0 +1,31 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+int main() 
+{
+    string name;
+    int age; 
+    float height;
+    double weight;
+    char blood_group;
+
+    cout << "enter your name:";
+    cin >> name;
+    cout << "Enter your age:";
+    cin >> age;
+    cout << "Enter your height:";
+    cin >> height;
+    cout << "Enter your weight:";
+    cin >> weight;
+    cout << "Enter your blood_group:";
+    cin >> blood_group; 
+    
+    cout << "/n---  user information ---/n" << endl;
+    cout << "name :" <<name << endl;
+    cout << "age :" << age << endl;
+    cout << "height :" << height << endl;
+    cout << "weight :" << weight << endl;
+    cout << "blood_group :" << blood_group << endl;
+
+    return 0;
+}

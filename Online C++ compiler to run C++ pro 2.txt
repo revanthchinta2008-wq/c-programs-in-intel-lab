@@ -1,0 +1,33 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+
+//class defination
+class car {
+    public:
+    string brand; //data member
+    string model;
+    int price;
+    int year;
+    
+     //member function 
+     void display() {
+         cout << "brand :" << brand <<endl << "model :" << model <<endl << "price :" << price <<price <<endl << "year :" << year <<endl;
+         
+    };
+    
+};
+
+int main() {
+    //creating an object of the class
+    car car1;
+    car1.brand = "Audi";
+    car1.model = "B-class";
+    car1.price = 5000000;
+    car1.year = 2024;
+    
+    //acess member function 
+    car1.display();
+
+    return 0;
+}

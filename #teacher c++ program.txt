@@ -1,0 +1,66 @@
+#include <iostream>
+using namespace std;
+
+//class defination
+
+    class Teacher {
+    public:
+    string teacher_name; //data member
+    string subject_they_teach;
+    int years_of_experience;
+    char gender;
+    
+     //member function 
+     void display() {
+         cout << "teacher_name :" << teacher_name <<endl; 
+         cout<< "subject_they_teach :" << subject_they_teach <<endl;
+         cout<< "years_of_experience :" <<years_of_experience  <<endl; 
+         cout<< "gender :" << gender <<endl;
+         
+    }
+    
+};
+
+int main() {
+    //creating an object of the class
+    Teacher zacheen_sir;
+    
+    cout << "enter ur teacher_name :"<< endl;
+    //cin >>car1.brand;
+    getline(cin,zacheen_sir.teacher_name);
+    
+    cout << "enter ur subject_they_teach:"<< endl;
+   // cin >>car1.model;
+   getline(cin,zacheen_sir.subject_they_teach);
+    
+    cout << "enter ur years_of_experience :"<< endl;
+    cin >>zacheen_sir.years_of_experience;
+    
+    cout << "enter ur gender:"<< endl;
+    cin >>zacheen_sir.gender;
+    
+   
+    cin.ignore(); //buffer values will be ignored
+   
+   Teacher ramya_mam; //creating an object to the class car
+     
+ cout << "enter ur teacher_name  :"<< endl;
+    //cin >>.brand
+    getline(cin,ramya_mam.teacher_name);
+    
+    cout << "enter ur subject_they_teach:"<< endl;
+   // cin >>car1.model;
+   getline(cin,ramya_mam.subject_they_teach);
+    
+    cout << "enter ur years_of_experience :"<< endl;
+    cin >>ramya_mam.years_of_experience;
+    
+    cout << "enter ur gender :"<< endl;
+    cin >>ramya_mam.gender;
+    
+    zacheen_sir.display();
+    ramya_mam.display();
+   
+   
+   return 0;
+}

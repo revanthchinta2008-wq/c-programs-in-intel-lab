@@ -1,0 +1,39 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+int main() 
+{
+    char text;
+    cout << "Enter a day of the week :";
+    cin >> text;
+    text=toupper(text);
+    //switch statement to determine the day of the week
+    switch(text)
+    {
+        case 'M':
+          cout << "monday"<<endl;
+          break;
+        case 'T':
+          cout << "tuesday"<<endl;
+          break;
+        case 'W' :
+          cout << "wednesday"<<endl;
+          break;
+        case 'D':
+          cout <<" thursday"<<endl;
+          break;
+        case 'F':
+          cout << "friday"<<endl;
+          break;
+        case 'S':
+         cout<< "saturday"<<endl;
+         break;
+        case 'A':
+         cout<< "sunday"<<endl;
+         break;
+    
+        default:
+        cout << "invalid day!please enter a number between 1 and 7"<<endl;
+    }
+    return 0;
+}
